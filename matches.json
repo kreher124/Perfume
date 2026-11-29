@@ -245,6 +245,9 @@
 "angelos creations olfactives|pothos": {
 "p": "Angelos-Creations-Olfactives/Pothos-129966"
 },
+"anomalia|jardins humanistes": {
+"p": "Anomalia-Paris/Jardin-Humanistes-77615"
+},
 "anti anti|kleopatra": {
 "h": "ānti",
 "p": "Anti/Kleopatra-135488"
@@ -466,6 +469,16 @@
 },
 "bortnikoff|musk cologne": {
 "p": "Bortnikoff/Musk-Cologne-55971"
+},
+"bottega veneta|": {
+"i": "https://www.fragrantica.com/mdimg/dizajneri/o.1266.jpg",
+"src": [
+"https://www.fragrantica.com/designers/Bottega-Veneta.html",
+"https://en.wikipedia.org/wiki/Bottega_Veneta"
+]
+},
+"bottega veneta|alchemie": {
+"p": "Bottega-Veneta/Alchemie-97885"
 },
 "boy smells|rose load": {
 "p": "Boy-Smells/Rose-Load-66842"
@@ -1551,6 +1564,9 @@
 "i": "https://www.ensaroud.com/wp-content/uploads/2023/12/Rosa-Rugosa-Japan.jpg",
 "src": "https://www.ensaroud.com/product/japanese-red-rose/"
 },
+"epichron|twin peaks": {
+"p": "Epichron/Twin-Peaks-shuang-ji-105474"
+},
 "eredi zucca|eau de parfum discovery set discovery set": {
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.7282.jpg",
 "src": "https://www.fragrantica.com/designers/Eredi-Zucca.html"
@@ -1614,6 +1630,16 @@
 "fenty|fenty": {
 "n": "Fenty Eau de Parfum",
 "p": "Fenty/Fenty-68677"
+},
+"filippo sorcinelli|discovery kit": {
+"i": "https://www.fragrantica.com/mdimg/dizajneri/o.2197.jpg",
+"src": [
+"https://www.fragrantica.com/designers/Filippo-Sorcinelli.html",
+"https://filipposorcinelli.com/en/collections/discovery-kit"
+]
+},
+"filippo sorcinelli|lavs": {
+"p": "Filippo-Sorcinelli/Lavs-29991"
 },
 "fischersund|the whole house": {
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.5898.jpg",
@@ -1923,6 +1949,9 @@
 },
 "guerlain|vetiver parfum": {
 "p": "Guerlain/Vetiver-Parfum-90801"
+},
+"gumamina|odette": {
+"p": "Gumamina/Odette-89311"
 },
 "harmonist|sacred water": {
 "h": "The Harmonist",
@@ -2695,6 +2724,10 @@
 "memo|irish leather": {
 "p": "Memo-Paris/Irish-Leather-18393"
 },
+"meo fusciuni|l oblio": {
+"n": "L'Oblìo",
+"p": "Meo-Fusciuni/L-Oblio-43793"
+},
 "meo fusciuni|sogni": {
 "p": "Meo-Fusciuni/Sogni-80086"
 },
@@ -2770,6 +2803,9 @@
 "n": "Muse",
 "p": "Andrea-Maack/Muse-107113"
 },
+"naomi goodsir|bois d ascese": {
+"p": "Naomi-Goodsir/Bois-d-Ascese-16582"
+},
 "nasomatto|narcotic venus": {
 "p": "Nasomatto/Narcotic-Venus-4292"
 },
@@ -2813,8 +2849,14 @@
 "nest|lychee rose": {
 "p": "Nest/Lychee-Rose-88577"
 },
+"new notes|latte di cherry": {
+"p": "New-Notes/Latte-di-Cherry-80278"
+},
 "nishane|thorns become roses": {
 "p": "Nishane/Thorns-Become-Roses-134972"
+},
+"nissaba|les alpes": {
+"p": "Nissaba/LES-ALPES-103463"
 },
 "nissaba|provence": {
 "p": "Nissaba/PROVENCE-80506"
@@ -2829,6 +2871,19 @@
 },
 "nomenclature|adr ett": {
 "p": "Nomenclature/Adr-ett-32278"
+},
+"nomenclature|cardamom milk": {
+"i": "https://cdn.shopify.com/s/files/1/0831/7127/files/CARDAMOM_MILK_LIGATURE_NOMENCLATURE.jpg?v=1794085402",
+"shop": "https://www.aedes.com"
+},
+"nomenclature|liquid cotton": {
+"p": "Nomenclature/Liquid-Cotton-148033"
+},
+"nomenclature|melting snow": {
+"i": "https://www.aedes.com/cdn/shop/files/melting_snow_still.jpg?v=1795483743&width=2048",
+"src": [
+"https://www.aedes.com/products/melting-snow-eau-de-parfum"
+]
 },
 "nonfiction|beige": {
 "n": "The Beige",
@@ -2886,6 +2941,9 @@
 "oddity|naked dance": {
 "h": ".Oddity",
 "p": "Oddity/Naked-Dance-75617"
+},
+"off script|wallflower": {
+"p": "Off-Script/Wallflower-140003"
 },
 "officine universelle buly|andean verbena and ulu basil": {
 "p": "Buly-1803/Verveine-des-Andes-et-Basilic-d-Ulu-104099"
@@ -3466,6 +3524,13 @@
 },
 "syd botanica|wavey tulip": {
 "p": "SYD-Botanica/Wavey-Tulip-87401"
+},
+"sylhouette parfums|romance noire": {
+"p": "Sylhouette-Parfums/Romance-Noire-100150"
+},
+"tada parfumeur|rose and thorns": {
+"n": "Rose & Thorns",
+"p": "Tada-Parfumeur/Rose-Thorns-122375"
 },
 "tale parfums|bad lily": {
 "p": "TALE-Parfum/Bad-Lily-102731"
