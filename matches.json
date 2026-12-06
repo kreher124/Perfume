@@ -545,6 +545,12 @@
 "byredo|desert dawn": {
 "p": "Byredo/Desert-Dawn-96188"
 },
+"byredo|eleventh hour": {
+"p": "Byredo/Eleventh-Hour-50934"
+},
+"byredo|eyes closed": {
+"p": "Byredo/Eyes-Closed-76339"
+},
 "byredo|gypsy water": {
 "p": "Byredo/Gypsy-Water-3575"
 },
@@ -554,6 +560,9 @@
 "byredo|le tulipe": {
 "n": "La Tulipe",
 "p": "Byredo/La-Tulipe-8441"
+},
+"byredo|mixed emotions": {
+"p": "Byredo/Mixed-Emotions-65525"
 },
 "byredo|mojave ghost": {
 "p": "Byredo/Mojave-Ghost-27040"
@@ -1141,6 +1150,9 @@
 "ds durga|durga": {
 "p": "DS-Durga/Durga-43398"
 },
+"ds durga|freetrapper": {
+"p": "DS-Durga/Freetrapper-12015"
+},
 "ds durga|golfjazz": {
 "p": "DS-Durga/Golfjazz-107516"
 },
@@ -1352,6 +1364,12 @@
 "h": "DSH Perfumes",
 "p": "DSH-Perfumes/Become-the-Shaman-44402"
 },
+"dsh|casa azul": {
+"h": "DSH Perfumes",
+"i": "https://www.cafleurebon.com/wp-content/uploads/2020/02/DSH-Perfumes-La-Casa-Azul-review.jpg",
+"n": "La Casa Azul",
+"src": "https://cafleurebon.com/dsh-perfumes-la-casa-azul-frida-stories-1-1-review-dawn-spencer-hurwitz-frida-kahlos-tango-draw/"
+},
 "dsh|cuir et champigon": {
 "h": "DSH Perfumes",
 "n": "Cuir et Champignon",
@@ -1503,6 +1521,10 @@
 "edlo|tilda swinton like this": {
 "h": "Etat Libre d'Orange",
 "p": "Etat-Libre-d-Orange/Tilda-Swinton-Like-This-8893"
+},
+"eight and bob|memoires de mustique": {
+"n": "Mémoires de Mustique",
+"p": "EIGHT-BOB/Memoires-de-Mustique-40643"
 },
 "eldo|clean suede tom of finland": {
 "h": "Etat Libre d'Orange",
@@ -3156,6 +3178,9 @@
 "https://www.fragrantica.com/designers/Perfumehead.html"
 ]
 },
+"perfumer h|dust": {
+"p": "Perfumer-H/Dust-75598"
+},
 "perfumer h|rain wood": {
 "p": "Perfumer-H/Rain-Wood-84776"
 },
@@ -3425,6 +3450,9 @@
 },
 "serge lutens|la religieuse": {
 "p": "Serge-Lutens/La-Religieuse-29636"
+},
+"serge lutens|nuit de cellophane": {
+"p": "Serge-Lutens/Nuit-de-Cellophane-5748"
 },
 "serge lutens|poivre noir": {
 "p": "Serge-Lutens/Poivre-Noir-75836"
