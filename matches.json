@@ -81,6 +81,9 @@
 "https://www.parfumo.com/Perfumes/4160_Tuesdays/flawed-fern"
 ]
 },
+"4160 tuesdays|midnight in the palace garden": {
+"p": "4160-Tuesdays/Midnight-in-the-Palace-Garden-32341"
+},
 "86 west|": {
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.6753.jpg",
 "src": [
@@ -260,6 +263,10 @@
 "angelos creations olfactives|pothos": {
 "p": "Angelos-Creations-Olfactives/Pothos-129966"
 },
+"angelos creations|narkissos": {
+"h": "Angelos Créations Olfactives",
+"p": "Angelos-Creations-Olfactives/Narkissos-104709"
+},
 "angelos creations|pnoi": {
 "h": "Angelos Creations Olfactives",
 "p": "Angelos-Creations-Olfactives/Pnoi-Pno-95492"
@@ -381,6 +388,9 @@
 },
 "arquiste|a grove by the sea": {
 "p": "Arquiste/A-Grove-by-The-Sea-94584"
+},
+"artimique|philtre d ambre": {
+"p": "Artimique/Philtre-d-Ambre-107429"
 },
 "astier de villatte|mantes la jolie": {
 "p": "Astier-de-Villatte/Mantes-La-Jolie-88760"
@@ -744,6 +754,9 @@
 "chanel|1957 parfum": {
 "n": "1957",
 "p": "Chanel/1957-Eau-de-Parfum-52483"
+},
+"chanel|beige": {
+"p": "Chanel/Les-Exclusifs-de-Chanel-Beige-4686"
 },
 "chanel|bleu": {
 "n": "Bleu de Chanel",
@@ -1345,6 +1358,11 @@
 "n": "In the Jungle Groove",
 "src": "https://dshperfumes.com/shop/in-the-jungle-groove-limited-edition"
 },
+"dsh perfumes|insenso sacro": {
+"src": [
+"https://nstperfume.com/2026/12/04/dawn-spencer-hurwitz-insenso-sacro-more-new-fragrances/"
+]
+},
 "dsh perfumes|joshua tree edp": {
 "h": "DSH Perfumes",
 "n": "Joshua Tree",
@@ -1755,6 +1773,9 @@
 "https://en.wikipedia.org/wiki/%C3%89tat_libre_d'Orange"
 ]
 },
+"etat libre d orange|above the waves": {
+"p": "Etat-Libre-d-Orange/Above-the-Waves-105774"
+},
 "ex nihilo|iris porcelana": {
 "p": "Ex-Nihilo/Iris-Porcelana-71577"
 },
@@ -1884,6 +1905,9 @@
 },
 "gallagher fragrances|behold patchouli": {
 "p": "Gallagher-Fragrances/Behold-Patchouli-63148"
+},
+"gallagher fragrances|ginfinity": {
+"p": "Gallagher-Fragrances/Ginfinity-132701"
 },
 "goutal|gardenia passion": {
 "p": "Goutal/Gardenia-Passion-1188"
@@ -2107,6 +2131,9 @@
 "https://www.fragrantica.com/designers/Hellenist.html"
 ]
 },
+"hellenist|le chant d achille": {
+"p": "Hellenist/Le-Chant-d-Achille-102456"
+},
 "henrik vibskov|ambient glare 5 o clock": {
 "p": "Henrik-Vibskov/Ambient-Glare-5-O-Clock-130458"
 },
@@ -2279,6 +2306,9 @@
 "https://www.fragrantica.com/designers/Contradictions-in-ILK.html"
 ]
 },
+"ilk|fantasist": {
+"p": "Contradictions-in-ILK/Fantasist-61383"
+},
 "imaginary authors|": {
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.1538.jpg",
 "src": [
@@ -2291,6 +2321,9 @@
 "imaginary authors|explosions in the sky": {
 "n": "Slow Explosions",
 "p": "Imaginary-Authors/Slow-Explosions-40420"
+},
+"imaginary authors|impassable wilderness": {
+"p": "Imaginary-Authors/Impassable-Wilderness-143597"
 },
 "imaginary authors|yesterday haze": {
 "p": "Imaginary-Authors/Yesterday-Haze-26987"
@@ -2325,6 +2358,11 @@
 "src": [
 "https://ministryofscent.com/products/crisp-dawn",
 "https://www.parfumo.com/Perfumes/J_Scent/crisp-dawn"
+]
+},
+"j scent|discovery set discovery set": {
+"src": [
+"https://www.fragrantica.com/designers/J-Scent.html"
 ]
 },
 "j scent|green tea": {
@@ -2401,6 +2439,9 @@
 "jorum studios|pony boy": {
 "p": "Jorum-Studio/Pony-Boy-77620"
 },
+"jovoy|pavillon rouge": {
+"p": "Jovoy-Paris/Pavillon-Rouge-51660"
+},
 "juliette has a gun|": {
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.228.jpg",
 "src": [
@@ -2409,6 +2450,9 @@
 },
 "juliette has a gun|not a perfume": {
 "p": "Juliette-Has-A-Gun/Not-A-Perfume-10296"
+},
+"juliette has a gun|ode to dullness": {
+"p": "Juliette-Has-A-Gun/Ode-To-Dullness-84757"
 },
 "juliette has a gun|pear inc": {
 "p": "Juliette-Has-A-Gun/Pear-Inc-66120"
@@ -2450,6 +2494,12 @@
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.4677.jpg",
 "src": [
 "https://www.fragrantica.com/designers/Kismet-Olfactive.html"
+]
+},
+"kismet olfactive|vetiver supreme": {
+"src": [
+"https://www.olfactif.com/products/vetiver-supreme",
+"https://stele.nyc/products/kismet-olfactive-vetiver-supreme-eau-de-parfum"
 ]
 },
 "kosui|sabako": {
@@ -2793,6 +2843,9 @@
 "https://www.fragrantica.com/designers/Mancera.html"
 ]
 },
+"mancera|royal vanilla": {
+"p": "Mancera/Royal-Vanilla-55845"
+},
 "marc antoine barrois|b87 135": {
 "p": "Marc-Antoine-Barrois/B87-135-129505"
 },
@@ -2917,6 +2970,11 @@
 "memo|irish leather": {
 "p": "Memo-Paris/Irish-Leather-18393"
 },
+"meo fusciuni|discovery set discovery set": {
+"src": [
+"https://www.fragrantica.com/designers/Meo-Fusciuni.html"
+]
+},
 "meo fusciuni|l oblio": {
 "n": "L'Oblìo",
 "p": "Meo-Fusciuni/L-Oblio-43793"
@@ -2971,6 +3029,9 @@
 },
 "montale|intense pepper": {
 "p": "Montale/Intense-Pepper-28120"
+},
+"montale|wood spices": {
+"p": "Montale/Wood-and-Spices-1147"
 },
 "montblanc|black meisterstuck": {
 "n": "Black Meisterstück",
@@ -3259,6 +3320,9 @@
 "https://www.fragrantica.com/designers/Ormonde-Jayne.html"
 ]
 },
+"ormonde jayne|vanilla aube": {
+"p": "Ormonde-Jayne/Vanilla-Aube-139265"
+},
 "ormonde jayne|verano": {
 "p": "Ormonde-Jayne/Verano-113248"
 },
@@ -3409,6 +3473,9 @@
 "src": [
 "https://www.fragrantica.com/designers/Pictor-Parfum.html"
 ]
+},
+"pictor parfum|dark room": {
+"p": "Pictor-Parfum/Dark-Room-92064"
 },
 "pineward|binderbole": {
 "n": "Bindebole",
@@ -3746,6 +3813,11 @@
 },
 "stora stuggan|thumbsucker": {
 "p": "Stora-Skuggan/Thumbsucker-64306"
+},
+"strange harvest|discovery set discovery set": {
+"src": [
+"https://www.fragrantica.com/designers/Strange-Harvest.html"
+]
 },
 "strangelove nyc|lostinflowers": {
 "n": "Lost in Flowers",
