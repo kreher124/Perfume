@@ -271,6 +271,10 @@
 "h": "Angelos Creations Olfactives",
 "p": "Angelos-Creations-Olfactives/Pnoi-Pno-95492"
 },
+"angelos creations|pothos": {
+"h": "Angelos Creations Olfactives",
+"p": "Angelos-Creations-Olfactives/Pothos-129966"
+},
 "anomalia|jardins humanistes": {
 "p": "Anomalia-Paris/Jardin-Humanistes-77615"
 },
@@ -380,6 +384,9 @@
 "aromag|magnolia de bleu": {
 "p": "Aromag-yan-lan/Magnolia-de-Bleu-qing-shui-mu-lan-104198"
 },
+"aromag|wild garlic": {
+"p": "Aromag-yan-lan/Wild-Garlic-ye-suan-88174"
+},
 "arpa studios|": {
 "i": "https://www.fragrantica.com/mdimg/dizajneri/o.5593.jpg",
 "src": [
@@ -409,6 +416,9 @@
 "avon|roses roses": {
 "p": "Avon/Roses-Roses-40169"
 },
+"azman|nocturnal immortal": {
+"p": "Azman/Nocturnal-Immortal-102996"
+},
 "azman|oh my shisha": {
 "i": "https://media.parfumo.com/perfumes/65/65ab13_oh-my-shisha-azman_1200.jpg?width=720&aspect_ratio=1:1",
 "src": [
@@ -437,6 +447,9 @@
 "beaufort|fathom v": {
 "h": "BeauFort London",
 "p": "BeauFort-London/Fathom-V-40732"
+},
+"berdoues|somei yoshino": {
+"p": "Parfums-Berdoues/Somei-Yoshino-31435"
 },
 "billie eilish|no 2": {
 "n": "Eilish No. 2",
@@ -751,6 +764,14 @@
 "https://en.wikipedia.org/wiki/Celine_(brand)"
 ]
 },
+"chanel|": {
+"src": [
+"https://www.fragrantica.com/designers/Chanel.html"
+]
+},
+"chanel|1932": {
+"p": "Chanel/1932-Eau-de-Parfum-41778"
+},
 "chanel|1957 parfum": {
 "n": "1957",
 "p": "Chanel/1957-Eau-de-Parfum-52483"
@@ -758,9 +779,15 @@
 "chanel|beige": {
 "p": "Chanel/Les-Exclusifs-de-Chanel-Beige-4686"
 },
+"chanel|bel respiro": {
+"p": "Chanel/Bel-Respiro-Eau-de-Parfum-41782"
+},
 "chanel|bleu": {
 "n": "Bleu de Chanel",
 "p": "Chanel/Bleu-de-Chanel-Eau-de-Parfum-25967"
+},
+"chanel|bois des iles": {
+"p": "Chanel/Bois-des-Iles-Eau-de-Parfum-41787"
 },
 "chanel|boy": {
 "p": "Chanel/Boy-Eau-de-Parfum-37473"
@@ -768,8 +795,32 @@
 "chanel|coromandel": {
 "p": "Chanel/Coromandel-Eau-de-Parfum-41783"
 },
+"chanel|cuir de russie": {
+"p": "Chanel/Cuir-de-Russie-Eau-de-Parfum-41786"
+},
+"chanel|eau de cologne": {
+"p": "Chanel/Eau-de-Cologne-90642"
+},
+"chanel|gardenia": {
+"p": "Chanel/Gardenia-Eau-de-Parfum-41788"
+},
+"chanel|jersey": {
+"p": "Chanel/Jersey-Eau-de-Parfum-41776"
+},
+"chanel|la pausa": {
+"p": "Chanel/La-Pausa-Eau-de-Parfum-41781"
+},
 "chanel|le lion": {
 "p": "Chanel/Le-Lion-Eau-de-Parfum-61036"
+},
+"chanel|misia": {
+"p": "Chanel/Misia-Eau-de-Parfum-41777"
+},
+"chanel|n 18": {
+"p": "Chanel/N018-Eau-de-Parfum-41784"
+},
+"chanel|n 22": {
+"p": "Chanel/N022-Eau-de-Parfum-41789"
 },
 "chanel|no 19": {
 "n": "No. 19",
@@ -1172,6 +1223,10 @@
 "diptyque|l ombre dans l eau eau de parfum": {
 "p": "Diptyque/L-Ombre-Dans-L-Eau-Eau-de-Parfum-49099"
 },
+"diptyque|l ombre dans l eau edp": {
+"n": "L'Ombre Dans L'Eau Eau de Parfum",
+"p": "Diptyque/L-Ombre-Dans-L-Eau-Eau-de-Parfum-49099"
+},
 "diptyque|lilyphea": {
 "n": "Lilyphéa",
 "p": "Diptyque/Lilyphea-96740"
@@ -1200,6 +1255,9 @@
 "p": "Dolce-Gabbana/D-G-Anthology-L-Amoureux-6-6087"
 },
 "dosigoh|08 cinnamon punch": {
+"p": "dosigoh/08-Cinnamon-Punch-124946"
+},
+"dosigoh|cinnamon punch": {
 "p": "dosigoh/08-Cinnamon-Punch-124946"
 },
 "dosigoh|ink wind": {
@@ -1810,6 +1868,9 @@
 "n": "Between Two Trees",
 "p": "Floraiku/Between-Two-Trees-46172"
 },
+"floris london|elite": {
+"p": "Floris/Elite-5545"
+},
 "floris|elite": {
 "p": "Floris/Elite-5545"
 },
@@ -2118,6 +2179,9 @@
 "h": "The Harmonist",
 "p": "The-Harmonist/Sacred-Water-36737"
 },
+"heeley|cardinal": {
+"p": "James-Heeley/Cardinal-7844"
+},
 "heeley|iris de nuit": {
 "p": "James-Heeley/Iris-de-Nuit-7850"
 },
@@ -2421,6 +2485,12 @@
 "n": "Wood Sage & Sea Salt",
 "p": "Jo-Malone-London/Wood-Sage-Sea-Salt-25529"
 },
+"jonah meltzer|green wings": {
+"src": [
+"https://www.jonahmeltzer.com/fragrances/p/greenwings",
+"https://monographscent.com/products/jonah-meltzer-green-wings"
+]
+},
 "joop|homme absolute": {
 "n": "Homme Absolute",
 "p": "Joop/JOOP-Homme-Absolute-53450"
@@ -2641,6 +2711,9 @@
 "le galion|tilleul": {
 "p": "Le-Galion/Tilleul-63453"
 },
+"le galion|tulipe": {
+"p": "Le-Galion/Tulipe-63456"
+},
 "le galion|vetyver": {
 "p": "Le-Galion/Vetyver-30981"
 },
@@ -2669,6 +2742,10 @@
 "le labo|the noir": {
 "n": "Thé Noir 29",
 "p": "Le-Labo/The-Noir-29-31872"
+},
+"les baines guerbois|rose graffiti": {
+"h": "Les Bains Guerbois",
+"p": "Les-Bains-Guerbois/Rose-Graffiti-130719"
 },
 "les bains guerbois|rose graffiti": {
 "p": "Les-Bains-Guerbois/Rose-Graffiti-130719"
@@ -3349,6 +3426,9 @@
 "h": "Papillon Artisan Perfumes",
 "p": "Papillon-Artisan-Perfumes/Salome-32210"
 },
+"papillon artisan perfumes|epona": {
+"p": "Papillon-Artisan-Perfumes/Epona-95954"
+},
 "papillon artisan|dryad": {
 "p": "Papillon-Artisan-Perfumes/Dryad-45963"
 },
@@ -3693,14 +3773,52 @@
 "i": "https://cdn.shopify.com/s/files/1/0694/1953/2465/files/WILLOW_FULL_SIZE_2.png?v=1779148553",
 "shop": "https://sep28thperfumeries.com"
 },
+"serge lutens|a la nuit": {
+"p": "Serge-Lutens/A-La-Nuit-513"
+},
 "serge lutens|ambre sultan": {
 "p": "Serge-Lutens/Ambre-Sultan-2760"
+},
+"serge lutens|borneo 1834": {
+"p": "Serge-Lutens/Borneo-1834-5201"
+},
+"serge lutens|cheguri": {
+"n": "Chergui",
+"p": "Serge-Lutens/Chergui-2762"
+},
+"serge lutens|chene": {
+"n": "Chêne",
+"p": "Serge-Lutens/Chene-2761"
+},
+"serge lutens|cracheuse de flammes": {
+"p": "Serge-Lutens/Cracheuse-de-flammes-111009"
+},
+"serge lutens|cuir mauresque": {
+"p": "Serge-Lutens/Cuir-Mauresque-8548"
 },
 "serge lutens|daim blond": {
 "p": "Serge-Lutens/Daim-Blond-595"
 },
+"serge lutens|dans le bleu qui petiole": {
+"n": "Dans le Bleu qui Pétille",
+"p": "Serge-Lutens/Dans-Le-Bleu-Qui-Petille-74024"
+},
 "serge lutens|dent de lait": {
 "p": "Serge-Lutens/Dent-de-Lait-45668"
+},
+"serge lutens|des clous pour une pelure": {
+"p": "Serge-Lutens/Des-Clous-Pour-Une-Pelure-59873"
+},
+"serge lutens|ecrin de fumee": {
+"n": "Écrin de Fumée",
+"p": "Serge-Lutens/Ecrin-de-Fumee-79576"
+},
+"serge lutens|encens el lavender": {
+"n": "Encens et Lavande",
+"p": "Serge-Lutens/Encens-et-Lavande-13277"
+},
+"serge lutens|fille en aiguilles": {
+"p": "Serge-Lutens/Fille-en-Aiguilles-6619"
 },
 "serge lutens|fils de joie": {
 "n": "Fils de Joie",
@@ -3709,9 +3827,27 @@
 "serge lutens|five o clock au gingembre": {
 "p": "Serge-Lutens/Five-O-Clock-Au-Gingembre-2764"
 },
+"serge lutens|five o lock au gingembre": {
+"n": "Five O'Clock Au Gingembre",
+"p": "Serge-Lutens/Five-O-Clock-Au-Gingembre-2764"
+},
 "serge lutens|fleur l oranger": {
 "n": "Fleurs d'Oranger",
 "p": "Serge-Lutens/Fleurs-d-Oranger-545"
+},
+"serge lutens|fleurs d citronnier": {
+"n": "Fleurs de Citronnier",
+"p": "Serge-Lutens/Fleurs-de-Citronnier-59893"
+},
+"serge lutens|fumerie turque": {
+"p": "Serge-Lutens/Fumerie-Turque-2765"
+},
+"serge lutens|gris clair": {
+"p": "Serge-Lutens/Gris-Clair-59894"
+},
+"serge lutens|iris silver": {
+"n": "Iris Silver Mist",
+"p": "Serge-Lutens/Iris-Silver-Mist-1281"
 },
 "serge lutens|iris silver mist": {
 "p": "Serge-Lutens/Iris-Silver-Mist-1281"
@@ -3722,14 +3858,44 @@
 "serge lutens|la fille de berlin": {
 "p": "Serge-Lutens/La-Fille-de-Berlin-17162"
 },
+"serge lutens|la nuit tombee": {
+"n": "La Nuit Tombée",
+"p": "Serge-Lutens/La-Nuit-Tombee-123902"
+},
+"serge lutens|la proie pour l ombre": {
+"p": "Serge-Lutens/La-Proie-Pour-L-Ombre-68405"
+},
 "serge lutens|la religieuse": {
 "p": "Serge-Lutens/La-Religieuse-29636"
+},
+"serge lutens|le perce vent": {
+"p": "Serge-Lutens/Le-perce-vent-103065"
+},
+"serge lutens|leau serge lutens": {
+"n": "L'Eau Serge Lutens",
+"p": "Serge-Lutens/L-Eau-Serge-Lutens-74025"
+},
+"serge lutens|louve": {
+"p": "Serge-Lutens/Louve-2176"
+},
+"serge lutens|mandarin": {
+"n": "Mandarine Mandarin",
+"p": "Serge-Lutens/Mandarine-Mandarin-2766"
+},
+"serge lutens|muscs koublai khan": {
+"p": "Serge-Lutens/Muscs-Koublai-Khan-4090"
 },
 "serge lutens|nuit de cellophane": {
 "p": "Serge-Lutens/Nuit-de-Cellophane-5748"
 },
 "serge lutens|poivre noir": {
 "p": "Serge-Lutens/Poivre-Noir-75836"
+},
+"serge lutens|rahat loukoum": {
+"p": "Serge-Lutens/Rahat-Loukoum-10461"
+},
+"serge lutens|rose de nuit": {
+"p": "Serge-Lutens/Rose-de-Nuit-8547"
 },
 "serge lutens|sa majeste la rose": {
 "p": "Serge-Lutens/Sa-Majeste-la-Rose-943"
@@ -3740,9 +3906,30 @@
 "serge lutens|sarrasins": {
 "p": "Serge-Lutens/Sarrasins-2767"
 },
+"serge lutens|sidi bel abbes": {
+"n": "Sidi Bel-Abbès",
+"p": "Serge-Lutens/Sidi-Bel-Abbes-111008"
+},
+"serge lutens|tubereus e criminelle": {
+"n": "Tubéreuse Criminelle",
+"p": "Serge-Lutens/Tubereuse-Criminelle-5200"
+},
+"serge lutens|un bois sepia": {
+"n": "Un Bois Sépia",
+"p": "Serge-Lutens/Un-Bois-Sepia-13276"
+},
+"serge lutens|un bois vanille": {
+"p": "Serge-Lutens/Un-Bois-Vanille-478"
+},
+"serge lutens|un lys": {
+"p": "Serge-Lutens/Un-Lys-1270"
+},
 "serge lutens|vitriol d oeillet": {
 "n": "Vitriol d'Œillet",
 "p": "Serge-Lutens/Vitriol-d-oeillet-12537"
+},
+"serge lutens|zurafa": {
+"p": "Serge-Lutens/Zurafa-111007"
 },
 "set sail martinique|tommy bahama": {
 "h": "Tommy Bahama",
@@ -4245,5 +4432,9 @@
 },
 "zyrena|y2k": {
 "p": "Xyrena/Y2K-94118"
+},
+"|coup de foudre": {
+"h": "Aromag 岩兰",
+"p": "Aromag-yan-lan/Coup-de-Foudre-peng-ran-xin-dong-Parfum-113692"
 }
 }
